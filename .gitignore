@@ -1,0 +1,8 @@
+output/
+metastore_db/
+derby.log
+__pycache__/
+*.pyc
+*.log
+data/NASA_access_log_Aug95
+data/NASA_access_log_Jul95
